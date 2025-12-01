@@ -1,0 +1,38 @@
+{
+  "image_id": "fridge_000012",
+  "image_path": "data/generated_images/fridge_000012.png",
+  "seed": 12,
+  "style": "compact apartment refrigerator",
+  "fullness": "well stocked",
+  "lighting": "cool white LED light",
+  "items": [
+    "tomato",
+    "cucumber",
+    "lemon",
+    "water_bottle",
+    "lettuce",
+    "ketchup",
+    "chicken",
+    "apple",
+    "broccoli",
+    "milk",
+    "juice",
+    "yogurt"
+  ],
+  "item_prompts": [
+    "tomatoes",
+    "cucumber",
+    "lemon",
+    "water bottle",
+    "lettuce head",
+    "ketchup bottle",
+    "chicken wrapped",
+    "red apple",
+    "broccoli",
+    "milk carton",
+    "juice bottle",
+    "yogurt cup"
+  ],
+  "num_items": 12,
+  "turkish_weights": true
+}

@@ -1,0 +1,22 @@
+{
+  "image_id": "fridge_000000",
+  "image_path": "data/generated_images/fridge_000000.png",
+  "seed": 0,
+  "style": "french door refrigerator",
+  "fullness": "nearly empty",
+  "lighting": "natural light from open door",
+  "items": [
+    "cucumber",
+    "carrot",
+    "lemon",
+    "tomato"
+  ],
+  "item_prompts": [
+    "cucumber",
+    "carrots",
+    "lemon",
+    "tomatoes"
+  ],
+  "num_items": 4,
+  "turkish_weights": true
+}

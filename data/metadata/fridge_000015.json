@@ -1,0 +1,20 @@
+{
+  "image_id": "fridge_000015",
+  "image_path": "data/generated_images/fridge_000015.png",
+  "seed": 15,
+  "style": "french door refrigerator",
+  "fullness": "nearly empty",
+  "lighting": "bright interior LED lighting",
+  "items": [
+    "eggs",
+    "ketchup",
+    "yogurt"
+  ],
+  "item_prompts": [
+    "eggs carton",
+    "ketchup bottle",
+    "yogurt cup"
+  ],
+  "num_items": 3,
+  "turkish_weights": true
+}

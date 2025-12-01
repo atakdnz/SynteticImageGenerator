@@ -1,0 +1,22 @@
+{
+  "image_id": "fridge_000023",
+  "image_path": "data/generated_images/fridge_000023.png",
+  "seed": 23,
+  "style": "mini fridge",
+  "fullness": "nearly empty",
+  "lighting": "warm yellow refrigerator light, cozy atmosphere, warm tones",
+  "items": [
+    "cucumber",
+    "tomato",
+    "cheese",
+    "yogurt"
+  ],
+  "item_prompts": [
+    "cucumber",
+    "tomatoes",
+    "cheese block",
+    "yogurt cup"
+  ],
+  "num_items": 4,
+  "turkish_weights": true
+}

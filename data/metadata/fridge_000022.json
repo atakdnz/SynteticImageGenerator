@@ -1,0 +1,24 @@
+{
+  "image_id": "fridge_000022",
+  "image_path": "data/generated_images/fridge_000022.png",
+  "seed": 22,
+  "style": "retro style fridge",
+  "fullness": "nearly empty",
+  "lighting": "natural sunlight streaming in from open door, moderate daylight",
+  "items": [
+    "cheese",
+    "water_bottle",
+    "tomato",
+    "eggs",
+    "apple"
+  ],
+  "item_prompts": [
+    "cheese block",
+    "water bottle",
+    "tomatoes",
+    "eggs carton",
+    "red apple"
+  ],
+  "num_items": 5,
+  "turkish_weights": true
+}

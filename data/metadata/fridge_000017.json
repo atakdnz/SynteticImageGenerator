@@ -1,0 +1,40 @@
+{
+  "image_id": "fridge_000017",
+  "image_path": "data/generated_images/fridge_000017.png",
+  "seed": 17,
+  "style": "premium smart refrigerator",
+  "fullness": "well stocked",
+  "lighting": "harsh fluorescent lighting, bright overexposed, clinical white",
+  "items": [
+    "broccoli",
+    "water_bottle",
+    "lemon",
+    "cheese",
+    "milk",
+    "orange",
+    "tomato",
+    "carrot",
+    "cucumber",
+    "strawberries",
+    "ketchup",
+    "eggs",
+    "apple"
+  ],
+  "item_prompts": [
+    "broccoli",
+    "water bottle",
+    "lemon",
+    "cheese block",
+    "milk carton",
+    "orange",
+    "tomatoes",
+    "carrots",
+    "cucumber",
+    "strawberries container",
+    "ketchup bottle",
+    "eggs carton",
+    "red apple"
+  ],
+  "num_items": 13,
+  "turkish_weights": true
+}

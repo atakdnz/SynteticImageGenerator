@@ -1,0 +1,32 @@
+{
+  "image_id": "fridge_000024",
+  "image_path": "data/generated_images/fridge_000024.png",
+  "seed": 24,
+  "style": "side-by-side refrigerator",
+  "fullness": "moderately stocked",
+  "lighting": "dim low light, darker interior, low exposure, shadowy",
+  "items": [
+    "water_bottle",
+    "ketchup",
+    "cheese",
+    "yogurt",
+    "lemon",
+    "milk",
+    "lettuce",
+    "juice",
+    "cucumber"
+  ],
+  "item_prompts": [
+    "water bottle",
+    "ketchup bottle",
+    "cheese block",
+    "yogurt cup",
+    "lemon",
+    "milk carton",
+    "lettuce head",
+    "juice bottle",
+    "cucumber"
+  ],
+  "num_items": 9,
+  "turkish_weights": true
+}

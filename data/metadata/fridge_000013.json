@@ -1,0 +1,32 @@
+{
+  "image_id": "fridge_000013",
+  "image_path": "data/generated_images/fridge_000013.png",
+  "seed": 13,
+  "style": "mini fridge",
+  "fullness": "moderately stocked",
+  "lighting": "cool white LED light",
+  "items": [
+    "water_bottle",
+    "yogurt",
+    "cheese",
+    "eggs",
+    "cucumber",
+    "apple",
+    "lemon",
+    "milk",
+    "carrot"
+  ],
+  "item_prompts": [
+    "water bottle",
+    "yogurt cup",
+    "cheese block",
+    "eggs carton",
+    "cucumber",
+    "red apple",
+    "lemon",
+    "milk carton",
+    "carrots"
+  ],
+  "num_items": 9,
+  "turkish_weights": true
+}

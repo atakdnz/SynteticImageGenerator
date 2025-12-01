@@ -1,0 +1,24 @@
+{
+  "image_id": "fridge_000031",
+  "image_path": "data/generated_images/fridge_000031.png",
+  "seed": 31,
+  "style": "modern stainless steel refrigerator",
+  "fullness": "nearly empty",
+  "lighting": "blue-tinted LED light, cool temperature, modern lighting, slightly dim",
+  "items": [
+    "eggs",
+    "cheese",
+    "broccoli",
+    "apple",
+    "yogurt"
+  ],
+  "item_prompts": [
+    "eggs carton",
+    "cheese block",
+    "broccoli",
+    "red apple",
+    "yogurt cup"
+  ],
+  "num_items": 5,
+  "turkish_weights": true
+}

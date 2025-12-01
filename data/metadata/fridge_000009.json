@@ -1,0 +1,40 @@
+{
+  "image_id": "fridge_000009",
+  "image_path": "data/generated_images/fridge_000009.png",
+  "seed": 9,
+  "style": "french door refrigerator",
+  "fullness": "well stocked",
+  "lighting": "dim fridge light",
+  "items": [
+    "yogurt",
+    "ketchup",
+    "milk",
+    "strawberries",
+    "cucumber",
+    "lettuce",
+    "chicken",
+    "eggs",
+    "broccoli",
+    "juice",
+    "tomato",
+    "carrot",
+    "orange"
+  ],
+  "item_prompts": [
+    "yogurt cup",
+    "ketchup bottle",
+    "milk carton",
+    "strawberries container",
+    "cucumber",
+    "lettuce head",
+    "chicken wrapped",
+    "eggs carton",
+    "broccoli",
+    "juice bottle",
+    "tomatoes",
+    "carrots",
+    "orange"
+  ],
+  "num_items": 13,
+  "turkish_weights": true
+}

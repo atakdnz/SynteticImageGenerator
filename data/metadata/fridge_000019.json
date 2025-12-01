@@ -1,0 +1,38 @@
+{
+  "image_id": "fridge_000019",
+  "image_path": "data/generated_images/fridge_000019.png",
+  "seed": 19,
+  "style": "modern stainless steel refrigerator",
+  "fullness": "moderately stocked",
+  "lighting": "warm yellow refrigerator light, cozy atmosphere, warm tones",
+  "items": [
+    "lemon",
+    "chicken",
+    "yogurt",
+    "orange",
+    "cheese",
+    "carrot",
+    "strawberries",
+    "milk",
+    "broccoli",
+    "juice",
+    "apple",
+    "eggs"
+  ],
+  "item_prompts": [
+    "lemon",
+    "chicken wrapped",
+    "yogurt cup",
+    "orange",
+    "cheese block",
+    "carrots",
+    "strawberries container",
+    "milk carton",
+    "broccoli",
+    "juice bottle",
+    "red apple",
+    "eggs carton"
+  ],
+  "num_items": 12,
+  "turkish_weights": true
+}

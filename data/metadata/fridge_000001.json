@@ -1,0 +1,38 @@
+{
+  "image_id": "fridge_000001",
+  "image_path": "data/generated_images/fridge_000001.png",
+  "seed": 1,
+  "style": "white classic refrigerator",
+  "fullness": "well stocked",
+  "lighting": "bright interior LED lighting",
+  "items": [
+    "cucumber",
+    "lettuce",
+    "water_bottle",
+    "tomato",
+    "apple",
+    "cheese",
+    "milk",
+    "carrot",
+    "juice",
+    "ketchup",
+    "orange",
+    "chicken"
+  ],
+  "item_prompts": [
+    "cucumber",
+    "lettuce head",
+    "water bottle",
+    "tomatoes",
+    "red apple",
+    "cheese block",
+    "milk carton",
+    "carrots",
+    "juice bottle",
+    "ketchup bottle",
+    "orange",
+    "chicken wrapped"
+  ],
+  "num_items": 12,
+  "turkish_weights": true
+}

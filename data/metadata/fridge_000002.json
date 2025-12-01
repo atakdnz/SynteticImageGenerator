@@ -1,0 +1,22 @@
+{
+  "image_id": "fridge_000002",
+  "image_path": "data/generated_images/fridge_000002.png",
+  "seed": 2,
+  "style": "modern stainless steel refrigerator",
+  "fullness": "nearly empty",
+  "lighting": "bright interior LED lighting",
+  "items": [
+    "yogurt",
+    "water_bottle",
+    "lemon",
+    "orange"
+  ],
+  "item_prompts": [
+    "yogurt cup",
+    "water bottle",
+    "lemon",
+    "orange"
+  ],
+  "num_items": 4,
+  "turkish_weights": true
+}

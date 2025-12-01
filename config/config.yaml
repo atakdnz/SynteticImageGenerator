@@ -1,0 +1,95 @@
+# Synthetic Fridge Dataset Generation Configuration
+
+# Dataset Configuration
+dataset:
+  name: "turkish_fridge_dataset"
+  total_images: 1350  # Target: 1,200-1,500 images
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+
+# Class Configuration
+classes:
+  num_classes: 17
+  class_file: "classes.py"
+  use_turkish_weights: true  # Use TURKISH_FREQUENCY_WEIGHTS for generation
+
+# ComfyUI Configuration
+comfyui:
+  host: "127.0.0.1"
+  port: 8000
+  workflow_file: "config/workflow_api.json"
+  timeout: 120  # seconds per image (increased for model loading)
+  max_retries: 3
+
+# Generation Configuration
+generation:
+  seed_start: 0
+  output_dir: "data/generated_images"
+  metadata_dir: "data/metadata"
+  image_format: "png"
+
+  # Fullness distribution (must sum to 1.0)
+  fullness_distribution:
+    "nearly empty": 0.25      # 2-4 items
+    "moderately stocked": 0.40  # 6-10 items
+    "well stocked": 0.25      # 10-15 items
+    "fully packed": 0.10      # 15-22 items
+
+  # Items per image range
+  items_per_image:
+    min: 8
+    max: 15
+    average_target: 11  # Target average for ~15,000 total instances
+
+# Auto-Labeling Configuration
+labeling:
+  model: "grounding_dino"
+  device: "mps"  # M1 Max GPU acceleration
+  confidence_threshold: 0.30  # Keep detections above this
+  batch_size: 4  # Optimized for 32GB M1 Max
+  output_dir: "data/annotations/auto"
+
+  # Quality tiers for human validation
+  validation_tiers:
+    tier1_threshold: 0.50  # Full review if confidence < 0.50
+    tier2_sample_rate: 0.10  # Random 10% spot check
+    tier3_threshold: 0.70  # Auto-accept if confidence > 0.70
+
+  # Metadata consistency check
+  check_metadata_match: true
+  max_missing_items: 2  # Flag if >2 expected items not detected
+
+# Quality Assurance Configuration
+quality:
+  report_dir: "data/quality_reports"
+
+  # Image quality checks
+  check_corruption: true
+  check_resolution: true
+  expected_resolution: [1024, 1024]  # Adjust based on your ComfyUI output
+
+  # Annotation quality checks
+  min_instances_per_class: 500  # Minimum instances per class
+  max_instances_per_class: 1200  # Maximum instances per class (balance check)
+
+  # Duplicate detection
+  duplicate_check: true
+  perceptual_hash_threshold: 5  # Hamming distance for near-duplicates
+
+# YOLO Export Configuration
+yolo:
+  format: "yolov8"  # YOLOv8/v11 format
+  output_dir: "data/annotations/yolo"
+  normalize_coords: true  # Normalize to [0, 1]
+
+  # Dataset splits
+  train_dir: "train"
+  val_dir: "val"
+  test_dir: "test"
+
+# Paths
+paths:
+  project_root: "/Users/atakan/Desktop/Projeler/SynteticImageGenerator"
+  prompt_generator: "promptGenerator.py"
+  classes: "classes.py"

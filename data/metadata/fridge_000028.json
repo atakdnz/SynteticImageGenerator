@@ -1,0 +1,36 @@
+{
+  "image_id": "fridge_000028",
+  "image_path": "data/generated_images/fridge_000028.png",
+  "seed": 28,
+  "style": "white classic refrigerator",
+  "fullness": "moderately stocked",
+  "lighting": "dim low light, darker interior, low exposure, shadowy",
+  "items": [
+    "carrot",
+    "apple",
+    "yogurt",
+    "tomato",
+    "cheese",
+    "juice",
+    "milk",
+    "orange",
+    "eggs",
+    "strawberries",
+    "ketchup"
+  ],
+  "item_prompts": [
+    "carrots",
+    "red apple",
+    "yogurt cup",
+    "tomatoes",
+    "cheese block",
+    "juice bottle",
+    "milk carton",
+    "orange",
+    "eggs carton",
+    "strawberries container",
+    "ketchup bottle"
+  ],
+  "num_items": 11,
+  "turkish_weights": true
+}

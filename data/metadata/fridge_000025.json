@@ -1,0 +1,30 @@
+{
+  "image_id": "fridge_000025",
+  "image_path": "data/generated_images/fridge_000025.png",
+  "seed": 25,
+  "style": "side-by-side refrigerator",
+  "fullness": "moderately stocked",
+  "lighting": "soft LED lighting, moderately lit interior, balanced exposure",
+  "items": [
+    "orange",
+    "milk",
+    "lemon",
+    "broccoli",
+    "carrot",
+    "cheese",
+    "chicken",
+    "ketchup"
+  ],
+  "item_prompts": [
+    "orange",
+    "milk carton",
+    "lemon",
+    "broccoli",
+    "carrots",
+    "cheese block",
+    "chicken wrapped",
+    "ketchup bottle"
+  ],
+  "num_items": 8,
+  "turkish_weights": true
+}

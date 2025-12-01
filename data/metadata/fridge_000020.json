@@ -1,0 +1,20 @@
+{
+  "image_id": "fridge_000020",
+  "image_path": "data/generated_images/fridge_000020.png",
+  "seed": 20,
+  "style": "retro style fridge",
+  "fullness": "nearly empty",
+  "lighting": "cool white LED strip lights, clinical bright lighting, cold tones",
+  "items": [
+    "milk",
+    "carrot",
+    "eggs"
+  ],
+  "item_prompts": [
+    "milk carton",
+    "carrots",
+    "eggs carton"
+  ],
+  "num_items": 3,
+  "turkish_weights": true
+}

@@ -1,0 +1,20 @@
+{
+  "image_id": "fridge_000030",
+  "image_path": "data/generated_images/fridge_000030.png",
+  "seed": 30,
+  "style": "premium smart refrigerator",
+  "fullness": "nearly empty",
+  "lighting": "cool white LED strip lights, moderate lighting, cold tones",
+  "items": [
+    "tomato",
+    "water_bottle",
+    "cheese"
+  ],
+  "item_prompts": [
+    "tomatoes",
+    "water bottle",
+    "cheese block"
+  ],
+  "num_items": 3,
+  "turkish_weights": true
+}

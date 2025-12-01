@@ -1,0 +1,24 @@
+{
+  "image_id": "fridge_000004",
+  "image_path": "data/generated_images/fridge_000004.png",
+  "seed": 4,
+  "style": "white classic refrigerator",
+  "fullness": "nearly empty",
+  "lighting": "dim fridge light",
+  "items": [
+    "tomato",
+    "cucumber",
+    "yogurt",
+    "cheese",
+    "eggs"
+  ],
+  "item_prompts": [
+    "tomatoes",
+    "cucumber",
+    "yogurt cup",
+    "cheese block",
+    "eggs carton"
+  ],
+  "num_items": 5,
+  "turkish_weights": true
+}

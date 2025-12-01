@@ -1,0 +1,33 @@
+# Core Dependencies
+Pillow>=10.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+
+# ComfyUI Integration
+websocket-client>=1.6.0
+requests>=2.31.0
+
+# Auto-Labeling (Install when internet available)
+# torch>=2.0.0
+# torchvision>=0.15.0
+# transformers>=4.30.0
+# groundingdino-py>=0.4.0
+# supervision>=0.16.0
+
+# Annotation & Quality Assurance
+opencv-python>=4.8.0
+imagehash>=4.3.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+
+# Label Studio Integration (Optional)
+# label-studio>=1.9.0
+
+# Model Training (Phase 5 - Optional)
+# ultralytics>=8.0.0
+
+# Development & Testing
+pytest>=7.4.0
+black>=23.0.0
